@@ -26,6 +26,28 @@ const publishDateString = post.data.pubDate.toISOString().slice(0, 10);
 <style>
     li {
         list-style: none !important;
+
+        > a {
+            display: block;
+            border-radius: 12px;
+            padding: 0.7em;
+            margin-left: -0.7em;
+            text-decoration: none;
+
+            h2,
+            p {
+                margin: 0;
+            }
+
+            &:hover,
+            &:focus-visible {
+                background-color: var(--background-100);
+
+                h2 {
+                    text-decoration: underline;
+                }
+            }
+        }
     }
 
     time {
