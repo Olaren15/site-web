@@ -1,5 +1,5 @@
 ---
-title: "Olaren wrapped 2026"
+title: "Olaren Wrapped 2026"
 description: "Looking back at 2026"
 pubDate: "2026-12-31"
 ---
